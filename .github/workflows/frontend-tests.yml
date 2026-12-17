@@ -23,6 +23,9 @@ on:
       - "tsconfig*.json"
       - "vite.config.ts"
 
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
